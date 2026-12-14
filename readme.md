@@ -1,5 +1,5 @@
 # oppam
-A flood and disaster prepardness app for Kerala, connecting citizen and volunteers together during floods.
+A flood and disaster preparedness app for Kerala, connecting citizens and volunteers together during floods.
 
 **Live demo:** https://aahdhithya.github.io/oppam/
 
